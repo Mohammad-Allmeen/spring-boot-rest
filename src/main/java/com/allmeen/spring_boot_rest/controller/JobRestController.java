@@ -1,4 +1,4 @@
-package com.allmeen.spring_boot_rest;
+package com.allmeen.spring_boot_rest.controller;
 
 import com.allmeen.spring_boot_rest.model.JobPost;
 import com.allmeen.spring_boot_rest.service.JobService;

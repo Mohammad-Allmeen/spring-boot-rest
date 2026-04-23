@@ -55,7 +55,6 @@ public class LoggingAspect {
     public void logmethodExecuted(JoinPoint jb){
         LOGGER.info("Method Executed: " + jb.getSignature().getName());
     }
-
 }
 
 
